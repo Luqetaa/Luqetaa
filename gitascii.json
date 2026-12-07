@@ -1,0 +1,261 @@
+{
+  "widgets": [
+    {
+      "instanceId": "widget_e3073d58-5bf2-4520-ad49-38ca9b6e9ab1",
+      "widgetId": "winxp-taskbar",
+      "name": "Winxp-taskbar Widget",
+      "position": {
+        "x": 0,
+        "y": 789
+      },
+      "size": {
+        "width": 800,
+        "height": 48
+      },
+      "config": {
+        "customTime": "03:33 AM",
+        "activeWindowLabel": "Luqetaa_resume.exe"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 1
+    },
+    {
+      "instanceId": "widget_2188d3b8-9467-4099-be53-a532dcad2881",
+      "widgetId": "winxp-window",
+      "name": "Winxp-window Widget",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 792,
+        "height": 384
+      },
+      "config": {
+        "hideBorder": true,
+        "themePreset": "Luna Blue (Default)",
+        "titleGradientStart": "#0058ee",
+        "titleGradientEnd": "#2989f5",
+        "customBio": "Graduando em Engenharia de Software pela FIAP e estagiário full-stack na DigitalLZ, aprofundando estudos em IA."
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 2
+    },
+    {
+      "instanceId": "widget_2ff86e07-ae1a-4f6c-8151-b0c7790f3bd3",
+      "widgetId": "pokemon-card",
+      "name": "Pokemon-card Widget",
+      "position": {
+        "x": 576,
+        "y": 541
+      },
+      "size": {
+        "width": 200,
+        "height": 248
+      },
+      "config": {
+        "searchQuery": "greninja",
+        "searchCards": [
+          {
+            "id": "det1-9",
+            "name": "Greninja",
+            "image": "https://assets.tcgdex.net/en/sm/det1/9/low.png"
+          },
+          {
+            "id": "xy0-14",
+            "name": "Greninja",
+            "image": "https://assets.tcgdex.net/en/xy/xy0/14/low.png"
+          },
+          {
+            "id": "P-A-019",
+            "name": "Greninja",
+            "image": "https://assets.tcgdex.net/en/tcgp/P-A/019/low.png"
+          },
+          {
+            "id": "30th-021",
+            "name": "Greninja ex",
+            "image": "https://assets.tcgdex.net/en/me/30th/021/low.png"
+          },
+          {
+            "id": "me04-022",
+            "name": "Mega Greninja ex",
+            "image": "https://assets.tcgdex.net/en/me/me04/022/low.png"
+          },
+          {
+            "id": "sm6-24",
+            "name": "Greninja GX",
+            "image": "https://assets.tcgdex.net/en/sm/sm6/24/low.png"
+          },
+          {
+            "id": "xy9-40",
+            "name": "Greninja",
+            "image": "https://assets.tcgdex.net/en/xy/xy9/40/low.png"
+          },
+          {
+            "id": "xy9-41",
+            "name": "Greninja BREAK",
+            "image": "https://assets.tcgdex.net/en/xy/xy9/41/low.png"
+          },
+          {
+            "id": "xy1-41",
+            "name": "Greninja",
+            "image": "https://assets.tcgdex.net/en/xy/xy1/41/low.png"
+          },
+          {
+            "id": "sv07-041",
+            "name": "Greninja ex",
+            "image": "https://assets.tcgdex.net/en/sv/sv07/041/low.png"
+          },
+          {
+            "id": "swsh10-046",
+            "name": "Radiant Greninja",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh10/046/low.png"
+          },
+          {
+            "id": "svp-054",
+            "name": "Greninja ex",
+            "image": "https://assets.tcgdex.net/en/sv/svp/054/low.png"
+          },
+          {
+            "id": "B1-073",
+            "name": "Greninja ex",
+            "image": "https://assets.tcgdex.net/en/tcgp/B1/073/low.png"
+          },
+          {
+            "id": "swsh8-73",
+            "name": "Greninja V",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh8/73/low.png"
+          },
+          {
+            "id": "A1-089",
+            "name": "Greninja",
+            "image": "https://assets.tcgdex.net/en/tcgp/A1/089/low.png"
+          },
+          {
+            "id": "A3a-093",
+            "name": "Greninja",
+            "image": "https://assets.tcgdex.net/en/tcgp/A3a/093/low.png"
+          },
+          {
+            "id": "me04-100",
+            "name": "Mega Greninja ex",
+            "image": "https://assets.tcgdex.net/en/me/me04/100/low.png"
+          },
+          {
+            "id": "sv06-106",
+            "name": "Greninja ex",
+            "image": "https://assets.tcgdex.net/en/sv/sv06/106/low.png"
+          },
+          {
+            "id": "sm10-107",
+            "name": "Greninja & Zoroark GX",
+            "image": "https://assets.tcgdex.net/en/sm/sm10/107/low.png"
+          },
+          {
+            "id": "me04-116",
+            "name": "Mega Greninja ex",
+            "image": "https://assets.tcgdex.net/en/me/me04/116/low.png"
+          }
+        ],
+        "imageUrl": "https://assets.tcgdex.net/en/swsh/swsh8/73/low.webp",
+        "cardRawUrl": "https://assets.tcgdex.net/en/swsh/swsh8/73/low.png",
+        "enableHolo": false
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 3
+    },
+    {
+      "instanceId": "widget_f6cb536b-966f-4dc7-8616-75742502324f",
+      "widgetId": "avatar",
+      "name": "Avatar Widget",
+      "position": {
+        "x": 224,
+        "y": 104
+      },
+      "size": {
+        "width": 72,
+        "height": 72
+      },
+      "config": {
+        "lockAspectRatio": true,
+        "hideBorder": true,
+        "hideDecorations": true
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 4
+    },
+    {
+      "instanceId": "widget_d1c3c0bb-755d-4ac2-8f26-0be852f8f49b",
+      "widgetId": "contribution-snake",
+      "name": "Contribution-snake Widget",
+      "position": {
+        "x": 0,
+        "y": 392
+      },
+      "size": {
+        "width": 800,
+        "height": 152
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 5
+    },
+    {
+      "instanceId": "widget_84238dff-8703-4c95-a875-7540895fed37",
+      "widgetId": "terminal-info",
+      "name": "Terminal-info Widget",
+      "position": {
+        "x": 8,
+        "y": 560
+      },
+      "size": {
+        "width": 504,
+        "height": 208
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 6
+    },
+    {
+      "instanceId": "widget_ec7b1b8f-2472-47cd-a596-68c502b2fb82",
+      "widgetId": "winxp-error-dialog",
+      "name": "Winxp-error-dialog Widget",
+      "position": {
+        "x": 140,
+        "y": 496
+      },
+      "size": {
+        "width": 520,
+        "height": 210
+      },
+      "config": {
+        "animationType": "fade-in",
+        "animationPreviewKey": 28,
+        "animationDuration": 400,
+        "animationEasing": "spring",
+        "animationDelay": 6000
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#060606",
+    "textColor": "#e5e5e5",
+    "accentColor": "#c5ff4a",
+    "borderColor": "#252525",
+    "fontFamily": "'JetBrains Mono', monospace",
+    "borderRadius": 0,
+    "padding": 24,
+    "themeMode": "dark",
+    "templateStyle": "native"
+  },
+  "templateId": "cyberpunk"
+}
